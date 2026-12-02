@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Window Event Test</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html,body{
+            width: 100%;
+            height: 100%;
+            box-sizing: border-box;
+        }
+        #main{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        input{
+            display: none;
+        }
+        #btn{
+            padding: 12px 20px;
+            background-color: rgb(97, 190, 159);
+            color: white;
+            font-size: 20px;
+            border-radius: 5px;
+
+        }
+        #btn:hover{
+            cursor: pointer;
+            background-color: rgba(51, 99, 83, 0.7);
+        }
+
+    </style>
+</head>
+<body>
+    <div id="main">
+
+        <input type="file" id="fileInput"></input>
+
+        <div id="btn">
+        Upload File
+    </div>
+    </div>
+
+    <script src="WindowEven.js"></script>
+</body>
+</html>
